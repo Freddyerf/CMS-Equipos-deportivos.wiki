@@ -1,5 +1,5 @@
 To-Do List
-* Poner que las noticias salgan de la base de datos
+* Poner que las noticias salgan de la base de datos **listo**
 * Crear vistas para cada noticia (o sea, una vista para presentarlas)
 * Hacer la galeria y crear el CRUD
 * Hacer el modulo de clasificados

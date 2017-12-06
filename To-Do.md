@@ -5,7 +5,7 @@ To-Do List
 * Hacer el modulo de clasificados
 * Arreglar las FAQ y crear el CRUD
 * Hacer el modulo de admin
-* Poner a funcionar el modulo de Parámetros
+* Poner a funcionar el modulo de Parámetros **listo**
 * Aprender a subir imagenes al host
 * Hacer el login dividido (y poder modificar los privilegios)
 * Hacer el mapa del módulo de miembros 

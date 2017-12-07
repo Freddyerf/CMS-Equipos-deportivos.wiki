@@ -3,7 +3,8 @@ To-Do List
 * Arreglar maquetación de botones en las noticias, eventos y anuncios publicados
 * Agregar imagenes a las noticias, eventos y anuncios
 * Poder asistir a eventos
-* Desactivar anuncios (como admin)
+* Caja de comentarios
+* Desactivar anuncios (como admin) **listo**
 * Hacer la galeria y crear el CRUD **listo**
 * Hacer el modulo de clasificados **listo**
 * Crear vistas para cada noticia (o sea, una vista para presentarlas) **listo**

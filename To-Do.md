@@ -1,13 +1,13 @@
 To-Do List
-* Poner que las noticias salgan de la base de datos **listo**
-* Crear vistas para cada noticia (o sea, una vista para presentarlas)
+* Aprender a subir imagenes al host
 * Hacer la galeria y crear el CRUD
 * Hacer el modulo de clasificados
-* Arreglar las FAQ y crear el CRUD
-* Hacer el modulo de admin
+* Crear vistas para cada noticia (o sea, una vista para presentarlas)
+* Poner que las noticias salgan de la base de datos **listo**
+* Arreglar las FAQ y crear el CRUD **listo**
+* Hacer el modulo de admin **listo**
 * Poner a funcionar el modulo de Parámetros **listo**
-* Aprender a subir imagenes al host
-* Hacer el login dividido (y poder modificar los privilegios)
-* Hacer el mapa del módulo de miembros 
+* Hacer el login dividido (y poder modificar los privilegios) **listo**
+* Hacer el mapa del módulo de miembros **listo**
 
 Y... Subirlo al host

@@ -1,7 +1,7 @@
 To-Do List
 * Aprender a subir imagenes al host
 * Hacer la galeria y crear el CRUD
-* Hacer el modulo de clasificados
+* Hacer el modulo de clasificados **listo**
 * Crear vistas para cada noticia (o sea, una vista para presentarlas) **listo**
 * Poner que las noticias salgan de la base de datos **listo**
 * Arreglar las FAQ y crear el CRUD **listo**

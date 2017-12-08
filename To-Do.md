@@ -1,9 +1,9 @@
 To-Do List
 * Aprender a subir imagenes al host
 * Arreglar maquetación de botones en las noticias, eventos y anuncios publicados
-* Agregar imagenes a las noticias, eventos y anuncios
+* Agregar imagenes a las noticias, eventos y anuncios **listo**
 * Poder asistir a eventos
-* Caja de comentarios
+* Caja de comentarios 
 * Desactivar anuncios (como admin) **listo**
 * Hacer la galeria y crear el CRUD **listo**
 * Hacer el modulo de clasificados **listo**
